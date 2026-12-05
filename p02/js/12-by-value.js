@@ -22,6 +22,7 @@ function replaceItem(item) {
 replaceItem(line);
 console.log('после replaceItem:', line);
 
+
 const withIncreasedQty = (item) => ({ ...item, qty: item.qty + 1 });
 
 const before = { name: 'Клавиатура', qty: 1 };
