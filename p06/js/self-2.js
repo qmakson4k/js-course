@@ -9,7 +9,7 @@ try {
 } catch (error) {
     const lines = error.stack.replace(/https?:\/\/[^/]+\//g, '').split('\n');
     for (const line of lines) console.log(line);
-    console.log('место ошибки:', lines[1].trim());   // первая строка после сообщения
+    console.log('место ошибки:', lines[1].trim());   
 }
 
 function safe(fn) {
